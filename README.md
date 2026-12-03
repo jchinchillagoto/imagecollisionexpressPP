@@ -48,6 +48,17 @@ All other use case categories exclude text messaging originator opt-in data and 
 
 SMS opt-in data and consent will not be sold, transferred, or shared with third parties or affiliates for their own marketing or promotional purposes.
 
+Data Sharing Restriction
+Your data will not be transferred to external organizations.
+
+Prohibited Disclosures
+
+We do not disclose consumer data to subcontractors.
+We do not disclose consumer data to messaging service providers.
+We do not disclose consumer data to aggregators.
+Limited Exception
+Consumer data may only be disclosed where strictly required by law.
+
 Data Security
 
 We maintain reasonable administrative, technical, and physical safeguards to protect your personal information from unauthorized access, disclosure, alteration, or misuse.
